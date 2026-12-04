@@ -115,7 +115,3 @@ check go beyond the original TIPE.
   70(2), 395–415.
 - J. Robinson (1951). An Iterative Method of Solving a Game. *Annals of Mathematics*
   54(2), 296–301.
-
-## Licence
-
-MIT. Jenaya Ali Desme.
