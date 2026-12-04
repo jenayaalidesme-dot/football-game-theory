@@ -101,11 +101,10 @@ tests/          known games, properties on random games, checks against the pape
 
 ## Background
 
-This started as my TIPE, the year-long research project of the French *classes
-préparatoires*, titled "Existe-t-il une stratégie optimale au football ?". The
-original work was a slide deck and standalone scripts. This repository is a later
-rewrite as a tested package, with the three-direction penalty game, the uncertainty
-analysis and the fictitious-play check added.
+This project grew out of my TIPE, the year-long research project of the French
+*classes préparatoires*, titled "Existe-t-il une stratégie optimale au football ?".
+The three-direction penalty game, the uncertainty analysis and the fictitious-play
+check go beyond the original TIPE.
 
 ## References
 
